@@ -1,12 +1,16 @@
-# Shruti Asgekar — Portfolio
+# 🌐 Shruti Asgekar — Portfolio
 
-A minimal, framework-free multi-page portfolio site: a home page with a project gallery, plus a dedicated page per project.
+A minimal, responsive, multi-page portfolio showcasing my projects, skills, and experience in AI, software development, and design.
 
-## Folder structure
+## 🔗 Live Portfolio
 
-```
+**Visit here:** https://shruti-asgekar.netlify.app
+
+## 📂 Project Structure
+
+```text
 /portfolio
-  index.html                     ← home page (hero + project grid)
+  index.html
   /projects
     kreativecart.html
     leaf-disease-cnn.html
@@ -14,36 +18,44 @@ A minimal, framework-free multi-page portfolio site: a home page with a project 
     eduforum.html
   /assets
     /css
-      style.css                  ← all styles, shared by every page
+      style.css
     /images
-      hero.jpg                   ← profile photo
-      kreativecart.svg           ← local illustration (no stock photo used)
+      hero.jpg
+      kreativecart.svg
   README.md
 ```
 
-Project pages pull `Leaf Disease Detection`, `Smart Document Classifier`, and `EduForum` images from Pixabay via hotlinked URLs (same images used in the original single-file version), so no extra image files are needed for those three.
+## ✨ Features
 
-## Editing content
+- Responsive multi-page portfolio
+- Dedicated pages for each project
+- Clean and minimal UI
+- Shared stylesheet for consistent design
+- AI, software, and web development projects
+- Fast-loading static website
 
-- **Home page copy / bio / links** → `index.html`
-- **Project card images, names, categories** → the `.card` blocks inside `index.html`
-- **Full project write-ups, tech tags, GitHub links** → the individual files in `/projects`
-- **Colors, fonts, spacing, hover effects** → `assets/css/style.css` (all pages share this one file, so a change there updates the whole site)
+## 🛠️ Built With
 
-## Deploying
+- HTML5
+- CSS3
+- JavaScript
+- Netlify (Hosting)
 
-### GitHub Pages
-1. Push this `portfolio` folder's contents to the root of a GitHub repository (or push the whole repo with this as the root).
-2. In the repo, go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to "Deploy from a branch", pick the `main` branch and `/ (root)` folder.
-4. Save — GitHub will publish the site at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
+## 🚀 Featured Projects
 
-### Netlify
-1. Drag and drop the `portfolio` folder onto [app.netlify.com/drop](https://app.netlify.com/drop), or connect the GitHub repo.
-2. No build command is needed — this is a static site, so leave the build settings blank and set the publish directory to `portfolio` (or the repo root if that's where these files live).
+- **KreativeCart** – AI-powered e-commerce platform.
+- **Leaf Disease Detection** – CNN-based plant disease detection system.
+- **Smart Document Classifier** – Intelligent document categorization using machine learning.
+- **EduForum** – A collaborative discussion platform for students.
 
-### Vercel
-1. Import the repo at [vercel.com/new](https://vercel.com/new).
-2. Framework preset: **Other** (no build step). Leave the output directory as the repo root (or `portfolio` if nested).
+## 📬 Contact
 
-All links in the site use relative paths, so it will work correctly regardless of which of the above you choose or what subpath it's served from.
+Feel free to connect with me:
+
+- **Portfolio:** https://shruti-asgekar.netlify.app
+- **GitHub:** https://github.com/<your-github-username>
+- **LinkedIn:** https://linkedin.com/in/<your-linkedin>
+
+---
+
+⭐ If you like this portfolio, feel free to star the repository!
