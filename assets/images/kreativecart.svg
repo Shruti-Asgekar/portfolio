@@ -1,0 +1,19 @@
+<svg width="1280" height="960" viewBox="0 0 1280 960" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="960" fill="#eeecfb"/>
+  <circle cx="960" cy="180" r="260" fill="#3c34c9" opacity="0.12"/>
+  <circle cx="160" cy="820" r="220" fill="#0f8a80" opacity="0.14"/>
+
+  <!-- simple storefront / basket motif -->
+  <g transform="translate(340,300)">
+    <rect x="0" y="140" width="600" height="330" rx="18" fill="#ffffff" stroke="#e7e4de" stroke-width="3"/>
+    <path d="M0 140 L40 30 H560 L600 140 Z" fill="#3c34c9"/>
+    <rect x="40" y="30" width="520" height="16" fill="#0f8a80"/>
+    <circle cx="220" cy="330" r="70" fill="#eeecfb" stroke="#3c34c9" stroke-width="4"/>
+    <circle cx="220" cy="330" r="34" fill="#3c34c9" opacity="0.35"/>
+    <circle cx="420" cy="330" r="70" fill="#eeecfb" stroke="#0f8a80" stroke-width="4"/>
+    <circle cx="420" cy="330" r="34" fill="#0f8a80" opacity="0.35"/>
+    <rect x="240" y="420" width="120" height="20" rx="10" fill="#e7e4de"/>
+  </g>
+
+  <text x="640" y="880" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="34" font-weight="600" fill="#17151f">KreativeCart</text>
+</svg>
