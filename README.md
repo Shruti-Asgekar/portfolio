@@ -43,7 +43,7 @@ A minimal, responsive, multi-page portfolio showcasing my projects, skills, and 
 
 ## 🚀 Featured Projects
 
-- **KreativeCart** – AI-powered e-commerce platform.
+- **KreativeCart** – Online marketplace for Maharashtrian artisans.
 - **Leaf Disease Detection** – CNN-based plant disease detection system.
 - **Smart Document Classifier** – Intelligent document categorization using machine learning.
 - **EduForum** – A collaborative discussion platform for students.
@@ -53,8 +53,8 @@ A minimal, responsive, multi-page portfolio showcasing my projects, skills, and 
 Feel free to connect with me:
 
 - **Portfolio:** https://shruti-asgekar.netlify.app
-- **GitHub:** https://github.com/<your-github-username>
-- **LinkedIn:** https://linkedin.com/in/<your-linkedin>
+- **GitHub:** https://github.com/Shruti-Asgekar
+- **LinkedIn:** https://www.linkedin.com/in/shruti-asgekar-384a572b4/
 
 ---
 
